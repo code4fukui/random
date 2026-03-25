@@ -1,18 +1,25 @@
 # random
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A simple web-based tool to generate random numbers.
+randam
 
-## Demo
-[https://code4fukui.github.io/random/](https://code4fukui.github.io/random/)
+**Live demo**: https://code4fukui.github.io/random/
 
-## Features
-- Generates random numbers of different sizes (8, 16, 32, 64 bytes)
-- Displays the random numbers in hexadecimal format
-- Allows users to regenerate the random numbers by clicking a button or changing the size
+## Technology Stack
 
-## Usage
-To use the tool, simply visit the [demo page](https://code4fukui.github.io/random/) and select the desired random number size from the dropdown. The random number will be displayed in the input field, and you can click the "regen" button to generate a new random number.
+**Browser modules (ES imports):**
+
+- [`Base16.js`](https://code4fukui.github.io/Base16/Base16.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/random/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
